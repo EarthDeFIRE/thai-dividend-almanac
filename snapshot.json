@@ -1,226 +1,226 @@
 {
- "generated": "2026-12-01T06:29+07:00",
+ "generated": "2026-12-02T15:07+07:00",
  "source": "Yahoo Finance chart endpoint · valuation recomputed from fundamentals.json (2026-09-22)",
  "stocks": {
   "SCB": {
-   "price": 156.0,
-   "prevClose": 154.0,
-   "asOf": "2026-11-30",
+   "price": 153.5,
+   "prevClose": 151.5,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 12.07,
-   "pb": 1.09,
-   "yld": 7.23
+   "pe": 11.88,
+   "pb": 1.07,
+   "yld": 7.35
   },
   "KBANK": {
-   "price": 254.0,
-   "prevClose": 251.0,
-   "asOf": "2026-11-30",
+   "price": 249.0,
+   "prevClose": 243.0,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 11.67,
-   "pb": 1.04,
-   "yld": 5.52,
+   "pe": 11.44,
+   "pb": 1.02,
+   "yld": 5.63,
    "note": "seed 154 ต่ำกว่า 52W low 163 → ราคา seed ผิดแน่นอน"
   },
   "KKP": {
-   "price": 108.5,
-   "prevClose": 113.5,
-   "asOf": "2026-11-30",
+   "price": 105.5,
+   "prevClose": 105.0,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 12.41,
-   "pb": 1.35,
-   "yld": 4.98
+   "pe": 12.07,
+   "pb": 1.32,
+   "yld": 5.12
   },
   "KTB": {
-   "price": 43.0,
-   "prevClose": 42.5,
-   "asOf": "2026-11-30",
+   "price": 42.5,
+   "prevClose": 41.5,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 12.03,
-   "pb": 1.32,
-   "yld": 4.85,
+   "pe": 11.89,
+   "pb": 1.31,
+   "yld": 4.9,
    "info": "yield คำนวณจาก DPS TTM 2.08 (TradingView)"
   },
   "TISCO": {
    "price": 125.5,
-   "prevClose": 125.5,
-   "asOf": "2026-11-30",
+   "prevClose": 124.0,
+   "asOf": "2026-12-02",
    "src": "YF",
    "pe": 14.63,
    "pb": null,
    "yld": 6.2
   },
   "BBL": {
-   "price": 183.0,
-   "prevClose": 180.5,
-   "asOf": "2026-11-30",
+   "price": 179.5,
+   "prevClose": 177.5,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 8.31,
-   "pb": 0.6,
-   "yld": 5.56,
+   "pe": 8.15,
+   "pb": 0.59,
+   "yld": 5.66,
    "info": "P/BV ใช้ BV 303.61 จาก AiO"
   },
   "TCAP": {
-   "price": 78.75,
-   "prevClose": 77.75,
-   "asOf": "2026-11-30",
+   "price": 76.5,
+   "prevClose": 76.0,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 9.45,
+   "pe": 9.18,
    "pb": null,
-   "yld": 4.45
+   "yld": 4.58
   },
   "TIDLOR": {
-   "price": 16.75,
-   "prevClose": 17.4,
-   "asOf": "2026-11-30",
+   "price": 16.2,
+   "prevClose": 17.05,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 8.68,
+   "pe": 8.4,
    "pb": null,
-   "yld": 6.22,
+   "yld": 6.44,
    "note": "yield TTM 5.8% ขัดกับ seed 1.8% — ตรวจว่ารวมปันผลหุ้น/พิเศษหรือไม่"
   },
   "GULF": {
-   "price": 60.0,
-   "prevClose": 59.5,
-   "asOf": "2026-11-30",
+   "price": 59.5,
+   "prevClose": 56.5,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 23.81,
+   "pe": 23.61,
    "pb": null,
-   "yld": 1.75
+   "yld": 1.76
   },
   "CPALL": {
-   "price": 51.0,
-   "prevClose": 50.5,
-   "asOf": "2026-11-30",
+   "price": 50.5,
+   "prevClose": 50.25,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 14.91,
-   "pb": 3.07,
-   "yld": 3.24
+   "pe": 14.76,
+   "pb": 3.04,
+   "yld": 3.27
   },
   "ADVANC": {
-   "price": 336.0,
-   "prevClose": 332.0,
-   "asOf": "2026-11-30",
+   "price": 332.0,
+   "prevClose": 325.0,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 18.66,
-   "pb": 19.11,
-   "yld": 10.2,
-   "yldCalc": 4.97,
+   "pe": 18.44,
+   "pb": 18.89,
+   "yld": 10.33,
+   "yldCalc": 5.03,
    "note": "Yield TTM 9.9% รวมปันผลพิเศษ · เครื่องคิดใช้ dps_recurring"
   },
   "BDMS": {
-   "price": 20.8,
-   "prevClose": 20.8,
-   "asOf": "2026-11-30",
+   "price": 20.7,
+   "prevClose": 20.45,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 21.67,
+   "pe": 21.56,
    "pb": null,
-   "yld": 3.63
+   "yld": 3.64
   },
   "WHAUP": {
-   "price": 6.36,
-   "prevClose": 6.52,
-   "asOf": "2026-11-30",
+   "price": 6.48,
+   "prevClose": 5.98,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 16.3,
+   "pe": 16.61,
    "pb": null,
-   "yld": 4.0
+   "yld": 3.93
   },
   "PTT": {
-   "price": 37.9,
-   "prevClose": 37.3,
-   "asOf": "2026-11-30",
+   "price": 38.2,
+   "prevClose": 37.0,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 8.73,
+   "pe": 8.8,
    "pb": null,
-   "yld": 5.57
+   "yld": 5.53
   },
   "PRM": {
-   "price": 8.46,
-   "prevClose": 8.7,
-   "asOf": "2026-11-30",
+   "price": 8.56,
+   "prevClose": 8.2,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 9.0,
+   "pe": 9.11,
    "pb": null,
-   "yld": 5.85
+   "yld": 5.78
   },
   "KTC": {
-   "price": 35.2,
-   "prevClose": 35.5,
-   "asOf": "2026-11-30",
+   "price": 34.9,
+   "prevClose": 34.6,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 10.76,
+   "pe": 10.67,
    "pb": null,
-   "yld": 5.13
+   "yld": 5.17
   },
   "TTW": {
-   "price": 9.84,
-   "prevClose": 9.68,
-   "asOf": "2026-11-30",
+   "price": 9.78,
+   "prevClose": 9.62,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 12.62,
+   "pe": 12.54,
    "pb": null,
-   "yld": 6.16
+   "yld": 6.2
   },
   "SIRI": {
    "price": 1.4,
-   "prevClose": 1.4,
-   "asOf": "2026-11-30",
+   "prevClose": 1.37,
+   "asOf": "2026-12-02",
    "src": "YF",
    "pe": 5.6,
    "pb": null,
    "yld": 9.29
   },
   "AP": {
-   "price": 8.1,
-   "prevClose": 8.04,
-   "asOf": "2026-11-30",
+   "price": 8.02,
+   "prevClose": 8.06,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 5.78,
-   "pb": 0.55,
-   "yld": 6.42
+   "pe": 5.72,
+   "pb": 0.54,
+   "yld": 6.48
   },
   "HMPRO": {
-   "price": 6.32,
-   "prevClose": 6.24,
-   "asOf": "2026-11-30",
+   "price": 6.28,
+   "prevClose": 6.18,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 13.74,
+   "pe": 13.65,
    "pb": null,
-   "yld": 6.11
+   "yld": 6.15
   },
   "SABINA": {
-   "price": 15.4,
-   "prevClose": 15.35,
-   "asOf": "2026-11-30",
+   "price": 15.35,
+   "prevClose": 15.3,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 13.03,
-   "pb": 2.93,
+   "pe": 12.98,
+   "pb": 2.92,
    "yld": null,
    "note": "ไม่มี DPS ที่ verify ได้ — ปล่อย null ไว้จนกว่าจะเช็คจาก SET"
   },
   "ICHI": {
-   "price": 14.9,
-   "prevClose": 14.8,
-   "asOf": "2026-11-30",
+   "price": 15.4,
+   "prevClose": 14.6,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 15.25,
-   "pb": 3.51,
-   "yld": 7.38,
+   "pe": 15.76,
+   "pb": 3.62,
+   "yld": 7.14,
    "note": "payout implied >100% — ปันผลเกินกำไร TTM"
   },
   "SCC": {
-   "price": 241.0,
-   "prevClose": 228.0,
-   "asOf": "2026-11-30",
+   "price": 236.0,
+   "prevClose": 222.0,
+   "asOf": "2026-12-02",
    "src": "YF",
-   "pe": 21.6,
+   "pe": 21.15,
    "pb": null,
-   "yld": 2.44
+   "yld": 2.49
   },
   "RATCH": {
    "price": 35.8,
-   "prevClose": 36.5,
-   "asOf": "2026-11-30",
+   "prevClose": 34.9,
+   "asOf": "2026-12-02",
    "src": "YF",
    "pe": 13.98,
    "pb": null,
@@ -228,7 +228,7 @@
   }
  },
  "market": {
-  "set_close": 7337.29,
-  "set_close_date": "2026-11-30"
+  "set_close": 7376.24,
+  "set_close_date": "2026-12-01"
  }
 }
