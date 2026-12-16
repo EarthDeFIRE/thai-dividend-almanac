@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:48+07:00",
+ "generated": "2026-12-17T02:59+07:00",
  "source": "Yahoo Finance chart endpoint · valuation recomputed from fundamentals.json (2026-09-22)",
  "stocks": {
   "SCB": {
@@ -228,7 +228,7 @@
   }
  },
  "market": {
-  "set_close": 7019.63,
-  "set_close_date": "2026-12-15"
+  "set_close": 6922.62,
+  "set_close_date": "2026-12-16"
  }
 }
